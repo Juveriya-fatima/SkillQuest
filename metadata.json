@@ -1,0 +1,8 @@
+{
+  "name": "SkillQuest — Interactive Programming Learning Platform",
+  "description": "Structured Python and Java programming education platform with interactive lessons, live code execution playground, adaptive practice quizzes, XP progression, daily streaks, and achievement tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
